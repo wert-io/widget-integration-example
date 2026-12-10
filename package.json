@@ -30,7 +30,7 @@
     "web3": "4.2.2"
   },
   "devDependencies": {
-    "@babel/core": "7.25.2",
+    "@babel/core": "7.29.17",
     "@babel/preset-env": "7.25.3",
     "@babel/preset-react": "7.24.7",
     "@babel/preset-typescript": "7.24.7",
